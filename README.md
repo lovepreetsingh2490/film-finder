@@ -8,10 +8,11 @@ openFrameworks app that searches films with The Movie Database (TMDB) API.
 - Messages for a missing or rejected key, no results and network errors.
 
 ## Run it
-1. Install openFrameworks 0.12 (https://openframeworks.cc/download/).
-2. Create a project with the Project Generator and copy this `src` folder into it.
-3. Put a free TMDB v3 API key (https://www.themoviedb.org/settings/api) in `bin/data/apikey.txt`.
-4. Build and run (`make && make run` in the MSYS2 UCRT64 shell; use the ucrt64 release of openFrameworks).
+1. Install Visual Studio 2026 with the "Desktop development with C++" workload.
+2. Download the openFrameworks release for Visual Studio 2026 (https://openframeworks.cc/download/) and unzip it.
+3. Open its Project Generator, import this folder and click Update. This points the project at your copy of openFrameworks.
+4. Put a free TMDB v3 API key (https://www.themoviedb.org/settings/api) in `bin/data/apikey.txt`.
+5. Open `FilmFinder.sln`, select Release and x64, and press Ctrl+F5.
 
 No addons are needed.
 
